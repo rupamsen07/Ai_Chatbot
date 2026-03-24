@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JARVIS</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-background">
+        <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="bg-shapes">
+            <!-- Warm earthy abstract blobs -->
+            <path d="M0,0 Q30,20 50,0 Z" fill="#e8cfa6" opacity="0.6" />
+            <path d="M100,0 Q80,40 100,60 Z" fill="#d18a70" opacity="0.5" />
+            <path d="M0,100 Q20,60 0,40 Z" fill="#b8644e" opacity="0.7" />
+            <path d="M100,100 Q60,90 80,100 Z" fill="#eedbc5" opacity="0.8" />
+            <circle cx="80" cy="20" r="30" fill="#fdf0df" filter="blur(20px)" />
+            <circle cx="10" cy="80" r="40" fill="#f6e1c8" filter="blur(25px)" />
+        </svg>
+    </div>
+    
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="header-info">
+                <div class="bot-avatar-main">
+                    <span class="avatar-letter">J</span>
+                </div>
+                <div>
+                    <h1>JARVIS</h1>
+                    <span class="subtitle">Your design assistant</span>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button class="icon-button" aria-label="Menu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="1"></circle>
+                        <circle cx="12" cy="5" r="1"></circle>
+                        <circle cx="12" cy="19" r="1"></circle>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <div class="chat-messages" id="chat-messages">
+            <!-- Initial Bot Message -->
+            <div class="message-wrapper bot">
+                <div class="message-sender">JARVIS</div>
+                <div class="message-row">
+                    <div class="msg-avatar">J</div>
+                    <div class="message-content">
+                        <p>Hello! I'm JARVIS. How can I assist you today? I can chat with you or generate stunning images.</p>
+                    </div>
+                </div>
+                <div class="message-time" id="start-time">10:00 AM</div>
+            </div>
+        </div>
+
+        <div class="chat-input-area">
+            <div class="input-actions-floating">
+                <!-- Toggle Mode Status -->
+                <div class="mode-badge" id="mode-badge">Text Mode</div>
+            </div>
+            
+            <div class="input-pill">
+                <textarea id="user-input" placeholder="Type your message..." rows="1"></textarea>
+                
+                <div class="input-icons">
+                    <button class="icon-btn" id="generate-image-btn" aria-label="Toggle Image Generation" title="Image Generation">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                            <polyline points="21 15 16 10 5 21"></polyline>
+                        </svg>
+                    </button>
+                    <button class="icon-btn primary" id="send-btn" aria-label="Send">
+                        <svg viewBox="0 0 24 24" fill="none" class="filled-icon">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
